@@ -1,4 +1,5 @@
-# ZepClient Launcher
+# ZepClient Launcher (DONT FOLLOW THE INSTRUCTIONS TO INSTALL TS)
+
 
 A clean, original Electron launcher starter for ZepClient.
 
